@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ituknown.org/blog/</id>
-    <title>笔记本 Blog</title>
+    <title>Journal Blog</title>
     <updated>2026-07-23T14:30:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://ituknown.org/blog/"/>
-    <subtitle>笔记本 Blog</subtitle>
+    <subtitle>Journal Blog</subtitle>
     <icon>https://ituknown.org/img/favicon.png</icon>
     <entry>
         <title type="html"><![CDATA[ECC 密钥对生成]]></title>
