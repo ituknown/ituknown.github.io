@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([["5165"],{252(e,s,c){c.d(s,{createArchitectureServices:()=>t.S});var t=c(34561);c(30508)}}]);
