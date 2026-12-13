@@ -1,0 +1,7 @@
+# Spring 强制使用 cglib 的好处 (/docs/java/spring/Spring%20%E5%BC%BA%E5%88%B6%E4%BD%BF%E7%94%A8%20cglib%20%E7%9A%84%E5%A5%BD%E5%A4%84)
+
+<Callout type="idea">
+CGLIB是针对类实现代理，主要是对指定的类生成一个子类，覆盖其中的方法（类似继承）。而JDK动态代理只能对实现了接口的类生成代理，而不能针对类。
+
+记得有个很经典的问题：如果不做特殊配置 spring 的 `@transactional注解`，放在类中非接口内的方法上时，是不起作用的。因为spring默认使用JDK的代理，被 Spring 代理的类只能拦截接口中的方法，不能拦截非接口中的方法。
+</Callout>
