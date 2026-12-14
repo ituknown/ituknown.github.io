@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"system/linux/%25E5%25AE%259A%25E6%2597%25B6%25E4%25BD%259C%25E4%25B8%259A/run-parts","s":[]},"h":64,"c":"$Q3"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"b":"O8T-WZL9B0l5YUTveFWPK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Xz7dCtox-_1_wWwaEf6-F","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
