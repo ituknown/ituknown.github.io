@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/spring/BeanFactory%2520%25E4%25B8%258E%2520FactoryBean%2520%25E5%258C%25BA%25E5%2588%25AB","s":[]},"h":64,"c":"$Q3"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"b":"0tOV10k36JsCatdbLwDvX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"irHqcCMoW-_bL1heFhg7I","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
