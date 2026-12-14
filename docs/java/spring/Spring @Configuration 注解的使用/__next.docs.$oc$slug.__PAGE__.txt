@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 bf:"ViewportBoundary"
-c0:I[92646,["$4","$5","$6","$7","$8"],"$bf"]
+c0:I[792646,["$4","$5","$6","$7","$8"],"$bf"]
 c1:"MetadataBoundary"
-c2:I[92646,["$4","$5","$6","$7","$8"],"$c1"]
+c2:I[792646,["$4","$5","$6","$7","$8"],"$c1"]
 c3:"$Sreact.suspense"
 c:X
 c:C
@@ -33,10 +33,10 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#前言","title":"前言"},{"depth":2,"url":"#再识-configuration","title":"再识 @Configuration "},{"depth":2,"url":"#源码解析","title":"源码解析"},{"depth":3,"url":"#invokebeandefinitionregistrypostprocessors","title":"invokeBeanDefinitionRegistryPostProcessors"},{"depth":3,"url":"#invokebeanfactorypostprocessors","title":"invokeBeanFactoryPostProcessors"},{"depth":2,"url":"#总结","title":"总结"}],"children":[["$","$L15",null,{"children":"Spring @Configuration 注解的使用"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8.mdx"}]]}],["$","$L1b",null,{"children":[["$","$L1c",null,{"as":"h2","id":"前言","children":"前言"}],"\n",["$","p",null,{"children":"@Configuration 注解是我们初识 JavaConfig 配置后最常使用的一个注解，甚至可以说该注解是我们最熟悉也是最陌生的注解（为什么要说最陌生？因为你未必真的懂他）。"}],"\n",["$","p",null,{"children":"在 SpringBoot 的大环境下我们基本上都已经摒弃了被 XML 支配的噩梦。但事实上，Spring 自 3.0 开始就已经整合了 JavaConfig。但那是很久远之前的事，笔者真正拥抱 JavaConfig 是在 Spring 4.x。"}],"\n",["$","p",null,{"children":["而我们学习 JavaConfig 的第一课就是认识 ",["$","code",null,{"children":"@Configuration**"}]," 注解。"]}],"\n",["$","p",null,{"children":"吹个牛来说，大家都是在公司能够独当一面做开发的人了，或多或少的都有被 XML 支配的恐惧。实在是因为配置起来太臃肿、繁琐和复杂！"}],"\n",["$","p",null,{"children":["一个项目里通常都会有多个 XML 配置文件。但是不管有多少个配置文件其语法都是使用 ",["$","code",null,{"children":"<beans />"}]," 标签包裹，在标签中我们一般还要引入各种命名空间，比如 ",["$","code",null,{"children":"C"}]," 命令空间、",["$","code",null,{"children":"P"}]," 命名空间等。而我们自定义的 Bean 则是在其内部，基本上都是如下写法："]}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"<?"}],["$","span",null,{"style":{"--shiki-light":"#22863A","--shiki-dark":"#85E89D"},"children":"xml"}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" version"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"="}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"1.0\""}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" encoding"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"="}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"UTF-8\""}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"?>"}]]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"<!-- 在 beans 内部引入命名空间, 如 AOP: xmlns:aop -->"}]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"<"}],"$L1f","$L20","$L21","$L22"]}],"\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a"]}]}]}],"\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","$L95","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","$La4","\n","$La5","\n","$La6","\n","$La7","\n","$La8","\n","$La9","\n","$Laa","\n","$Lab","\n","$Lac","\n","$Lad","\n","$Lae","\n","$Laf","\n","$Lb0","\n","$Lb1","\n","$Lb2","\n","$Lb3","\n","$Lb4","\n","$Lb5","\n","$Lb6","\n","$Lb7","\n","$Lb8","\n","$Lb9","\n","$Lba"]}]]}],["$Lbb","$Lbc"],"$Lbd"]}],"p":"$@be","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/spring/Spring%2520%40Configuration%2520%25E6%25B3%25A8%25E8%25A7%25A3%25E7%259A%2584%25E4%25BD%25BF%25E7%2594%25A8","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$Lc0",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lc2",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Spring @Configuration 注解的使用 | Journal"}],["$","meta","1",{"property":"og:title","content":"Spring @Configuration 注解的使用 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Spring @Configuration 注解的使用 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@c4","v":null,"s":"$d"}},"u":"$@c5","b":"Xz7dCtox-_1_wWwaEf6-F"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$Lc0",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lc2",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Spring @Configuration 注解的使用 | Journal"}],["$","meta","1",{"property":"og:title","content":"Spring @Configuration 注解的使用 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Spring @Configuration 注解的使用 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/spring/Spring%20@Configuration%20%E6%B3%A8%E8%A7%A3%E7%9A%84%E4%BD%BF%E7%94%A8/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@c4","v":null,"s":"$d"}},"u":"$@c5","b":"0tOV10k36JsCatdbLwDvX"}
 e8:I[20563,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-1f8:I[94677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-257:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+1f8:I[894677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
+257:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 :HL["https://media.ituknown.org/spring-media/%40Configuration/AbstractApplicationContext.webp","image"]
 :HL["https://media.ituknown.org/spring-media/%40Configuration/DefaultListableBeanFactory%20.webp","image"]
 1f:["$","span",null,{"style":{"--shiki-light":"#22863A","--shiki-dark":"#85E89D"},"children":"beans"}]
@@ -195,8 +195,8 @@ b7:["$","p",null,{"children":[["$","code",null,{"children":"BeanMethodIntercepto
 b8:["$","p",null,{"children":"所以，在之后的处理中并没有再调用原始方法。也就变相的说明了：被 @Configuration 注解的配置类保障了其内部定义的 Bean 只会被初始化一次~"}]
 b9:["$","p",null,{"children":"好了，今天的分享到此结束~~~"}]
 ba:["$","div",null,{"className":"flex gap-2 my-4 rounded-xl border bg-fd-card p-3 ps-1 text-sm text-fd-card-foreground","style":{"--callout-color":"var(--color-fd-idea, var(--color-fd-muted))"},"children":[["$","div",null,{"role":"none","className":"w-0.5 bg-(--callout-color)/50 rounded-sm"}],["$","$Le8",null,{"icon":"$5b:props:children:1:props:icon","className":"size-5 -me-0.5 fill-(--callout-color) text-(--callout-color)"}],["$","div",null,{"className":"flex flex-col gap-2 min-w-0 flex-1","children":["$undefined",["$","div",null,{"className":"text-fd-muted-foreground prose-no-margin empty:hidden","children":[["$","p",null,{"children":"说实话，Spring 的源码真的很难里阅读和理解，但是只要静下心来仔细认真的一步一步的分析就会得到意想不到的收获。"}],["$","p",null,{"children":"这份喜悦你是没办法与别人分享的，因为你看了代码很容易理解。但是你与别人不管怎么扯，说的天花乱坠，但是只要他没读过这份源码他就懵懵懂懂的一脸懵逼。所以，即使你认真的看了本文。阅读了一遍又一遍而没有认真的结合源代码一步一步调试你也不会有很大的收获了。"}],["$","p",null,{"children":"笔者写本文主要是用于个人总结，如果你查看了本文说明我们有缘。本文对你的多用就是起到引导作用，你需要结合本文按照代码一步一步调试就能收获这份喜悦~"}],["$","p",null,{"children":[["$","strong",null,{"children":"学习本来就没有捷径，只有在用最正确的方式，坚持去学，才方有收获！"}]," "]}]]}]]}]]}]
-bb:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-bc:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+bb:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+bc:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 bd:["$","$L257",null,{"children":["$","$c3",null,{"name":"Next.MetadataOutlet","children":"$@258"}]}]
 c5:true
 d:300

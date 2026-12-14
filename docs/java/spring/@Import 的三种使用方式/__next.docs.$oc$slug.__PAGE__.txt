@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 69:"ViewportBoundary"
-6a:I[92646,["$4","$5","$6","$7","$8"],"$69"]
+6a:I[792646,["$4","$5","$6","$7","$8"],"$69"]
 6b:"MetadataBoundary"
-6c:I[92646,["$4","$5","$6","$7","$8"],"$6b"]
+6c:I[792646,["$4","$5","$6","$7","$8"],"$6b"]
 6d:"$Sreact.suspense"
 c:X
 c:C
@@ -33,9 +33,9 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#前言","title":"前言"},{"depth":2,"url":"#import的三种使用方式","title":[["$","code",null,{"children":"@Import"}]," 的三种使用方式"]},{"depth":3,"url":"#导入普通类其他类","title":"导入普通类（其他类）"},{"depth":3,"url":"#导入-importselector的实现类","title":["导入 ",["$","code",null,{"children":"ImportSelector"}]," 的实现类"]},{"depth":3,"url":"#导入-importbeandefinitionregistrar-的实现类","title":"导入 ImportBeanDefinitionRegistrar 的实现类"},{"depth":2,"url":"#关于源码","title":"关于源码"},{"depth":2,"url":"#写在最后","title":"写在最后"}],"children":[["$","$L15",null,{"children":"@Import 的三种使用方式"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F.mdx"}]]}],["$","$L1b",null,{"children":[["$","$L1c",null,{"as":"h2","id":"前言","children":"前言"}],"\n",["$","p",null,{"children":[["$","code",null,{"children":"@Import"}]," 注解是 Spring 从 3.0 开始提供的具有导入一个或多个通用组件的注解。在 Spring 源码中随处可见，尤其是在元注解上更是常用。比如 Spring 的声明式事务注解，在其注解上就使用了 ",["$","code",null,{"children":"@Import"}]," 注解："]}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Target"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"(ElementType.TYPE)"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Retention"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"(RetentionPolicy.RUNTIME)"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Documented"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Import"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"(TransactionManagementConfigurationSelector.class)  "}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// <===== 看下这里"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"public"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":" @"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"interface"}],"$L1f","$L20"]}],"\n","$L21","\n","$L22"]}]}]}],"\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64"]}]]}],["$L65","$L66"],"$L67"]}],"p":"$@68","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/spring/%40Import%2520%25E7%259A%2584%25E4%25B8%2589%25E7%25A7%258D%25E4%25BD%25BF%25E7%2594%25A8%25E6%2596%25B9%25E5%25BC%258F","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L6a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L6c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"@Import 的三种使用方式 | Journal"}],["$","meta","1",{"property":"og:title","content":"@Import 的三种使用方式 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"@Import 的三种使用方式 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@6e","v":null,"s":"$d"}},"u":"$@6f","b":"Xz7dCtox-_1_wWwaEf6-F"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L6a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L6c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"@Import 的三种使用方式 | Journal"}],["$","meta","1",{"property":"og:title","content":"@Import 的三种使用方式 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"@Import 的三种使用方式 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/spring/@Import%20%E7%9A%84%E4%B8%89%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@6e","v":null,"s":"$d"}},"u":"$@6f","b":"0tOV10k36JsCatdbLwDvX"}
 7a:I[20563,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-157:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+157:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1f:["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":" EnableTransactionManagement"}]
 20:["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":" {"}]
 21:["$","span",null,{"className":"line","children":["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"    // ..."}]}]
@@ -106,8 +106,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 62:["$","p",null,{"children":["以上就是 Spring ",["$","code",null,{"children":"@Import"}]," 注解的基本的使用方式，该注解的主要作用就是导入一个普通类或者配置为为 Bean。上面只是基本的说明示例，具体还要在业务层面去实践。"]}]
 63:["$","p",null,{"children":["题外话，Spring 自 3.0 之后提供了基于 JavaConfig 的配置形式。在之前的版本使用的都是基于 XML 的配置形式，当然 Spring 在不断更新但是依然没有舍弃 XML。各有各的优势，通常我们都是两者结合使用，尤其是在 SpringBoot 中更常使用。因此，Spring 除了提供 ",["$","code",null,{"children":"@Import"}]," 注解之外还提供了另外一个注解： ",["$","strong",null,{"children":["$","code",null,{"children":"@ImportResource"}]}]," 。该注解与 ",["$","code",null,{"children":"@Import"}]," 不同，但是具有相同的功能： ",["$","strong",null,{"children":[["$","code",null,{"children":"@Import"}]," 导入的是 Java 类，而 ",["$","code",null,{"children":"@ImportResource"}]," 导入的是 XML。"]}]," 在业务中，如果想要导入基于 XML 的配置，我们只需要在配置类上使用该注解即可。比如在 ",["$","code",null,{"children":"resources"}]," 目录下有一个 ",["$","code",null,{"children":"spring-aop.xml"}]," 的配置文件，在配置类中我们使用该注解导入即可："]}]
 64:["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Configuration"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"ImportResource"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"("}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"classpath:spring-aop.xml\""}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":") "}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// <===== 导入 XML, 注意要加 classpath"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"public"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":" class"}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" Config"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":" {"}]]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"}"}]}]]}]}]}]
-65:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-66:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+65:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+66:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 67:["$","$L157",null,{"children":["$","$6d",null,{"name":"Next.MetadataOutlet","children":"$@158"}]}]
 6f:true
 d:300

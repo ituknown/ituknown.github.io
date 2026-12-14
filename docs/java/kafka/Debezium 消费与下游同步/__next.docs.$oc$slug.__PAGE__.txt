@@ -1,30 +1,30 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[94677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-1d:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[894677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
+1d:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
 54:"ViewportBoundary"
-55:I[92646,["$4","$5","$6","$7","$8"],"$54"]
+55:I[792646,["$4","$5","$6","$7","$8"],"$54"]
 56:"MetadataBoundary"
-57:I[92646,["$4","$5","$6","$7","$8"],"$56"]
+57:I[792646,["$4","$5","$6","$7","$8"],"$56"]
 58:"$Sreact.suspense"
 c:X
 c:C
@@ -32,10 +32,10 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#顺序与幂等两个前提","title":"顺序与幂等：两个前提"},{"depth":3,"url":"#顺序靠分区与位移","title":"顺序靠分区与位移"},{"depth":3,"url":"#下游写入必须幂等","title":"下游写入必须幂等"},{"depth":2,"url":"#降频窗口合并","title":"降频：窗口合并"},{"depth":3,"url":"#为什么需要","title":"为什么需要"},{"depth":3,"url":"#合并的本质","title":"合并的本质"},{"depth":3,"url":"#位移提交的安全模型关键坑","title":"位移提交的安全模型（关键坑）"},{"depth":2,"url":"#手写消费者实现","title":"手写消费者实现"},{"depth":2,"url":"#kafka-streams-实现","title":"Kafka Streams 实现"},{"depth":2,"url":"#容错外部副作用是最大坑","title":"容错：外部副作用是最大坑"},{"depth":3,"url":"#foreach-写外部系统不在事务里","title":"foreach 写外部系统不在事务里"},{"depth":3,"url":"#解法一foreach-内部兜住","title":"解法一：foreach 内部兜住"},{"depth":3,"url":"#解法二解耦推荐","title":"解法二：解耦（推荐）"},{"depth":4,"url":"#to-写回-kafka-比-foreach-可靠在哪","title":".to() 写回 Kafka 比 foreach 可靠在哪"},{"depth":4,"url":"#关键认识进-kafka-不等于写成功-es","title":"关键认识：进 Kafka 不等于写成功 ES"},{"depth":3,"url":"#死信与重试的通用做法","title":"死信与重试的通用做法"},{"depth":2,"url":"#方案选型","title":"方案选型"},{"depth":2,"url":"#参考来源","title":"参考来源"}],"children":[["$","$L15",null,{"children":"Debezium 消费与下游同步"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5.mdx"}]]}],["$","$L1b",null,{"children":[["$","p",null,{"children":"把 Debezium 产出的变更可靠同步到下游的工程实践。文中以同步 Elasticsearch 为例展开，顺序、合并、容错这套机制同样适用于其他下游（关系库、缓存、搜索索引等）。CDC 数据消费有三个绕不开的问题："}],"\n",["$","ol",null,{"children":["\n",["$","li",null,{"children":"同一行高频变更"}],"\n",["$","li",null,{"children":"消费端乱序"}],"\n",["$","li",null,{"children":"外部系统写入失败"}],"\n"]}],"\n",["$","p",null,{"children":["接下来将围绕顺序、降频、容错三件事做说明，给出可落地的实现与避坑点。阅读前假设你已按 ",["$","$L1c",null,{"href":"/docs/java/kafka/PostgreSQL%20%E8%BF%9E%E6%8E%A5%E5%99%A8","children":"PostgreSQL 连接器"}]," 跑通了变更投递，拿到了形如 ",["$","code",null,{"children":"pgdb.public.products"}]," 的数据 topic。"]}],"\n",["$","$L1d",null,{"as":"h2","id":"顺序与幂等两个前提","children":"顺序与幂等：两个前提"}],"\n",["$","$L1d",null,{"as":"h3","id":"顺序靠分区与位移","children":"顺序靠分区与位移"}],"\n",["$","p",null,{"children":"Debezium 默认用主键做消息 key，Kafka 按 key 哈希分区，同一主键的所有变更落同一分区，分区内按位移（offset）单调递增保序。消费端按位移顺序读，拿到的就是变更发生的真实先后。"}],"\n",["$","p",null,{"children":"不要用消息里的时间戳排序："}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","code",null,{"children":"source.ts_ns"}]," 精度只到微秒，同一事务或同一微秒内多条变更时间戳相同，无法区分。"]}],"\n",["$","li",null,{"children":"跨分区、跨实例时钟不同步，时间戳不可比。"}],"\n",["$","li",null,{"children":"位移是分区内唯一、单调、确定的权威顺序。"}],"\n"]}],"\n",["$","p",null,{"children":[["$","code",null,{"children":"source.lsn"}],"（PostgreSQL 的 WAL 日志序列号）单调递增，可用于离线对账，但在线消费仍以位移为准。顺序的完整机制（同 key 同分区、无主键表的坑、",["$","code",null,{"children":"message.key.columns"}],"）见 ",["$","$L1c",null,{"href":"/docs/java/kafka/PostgreSQL%20%E8%BF%9E%E6%8E%A5%E5%99%A8#%E6%B6%88%E8%B4%B9%E7%AB%AF%E9%A1%BA%E5%BA%8F%E4%BF%9D%E8%AF%81%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5","children":"PostgreSQL 连接器"}],"。"]}],"\n",["$","$L1d",null,{"as":"h3","id":"下游写入必须幂等","children":"下游写入必须幂等"}],"\n",["$","p",null,{"children":["无论怎么设计，崩溃、重平衡、重放都会导致同一条变更被消费多次。下游写入必须幂等：Elasticsearch 用主键当 ",["$","code",null,{"children":"_id"}],"，",["$","code",null,{"children":"op=c/u"}]," 用 ",["$","code",null,{"children":"after"}]," 整行覆盖，",["$","code",null,{"children":"op=d"}]," 删文档。重复消费靠主键覆盖兜底，最终一致。这是后面所有容错设计的安全网。"]}],"\n",["$","$L1d",null,{"as":"h2","id":"降频窗口合并","children":"降频：窗口合并"}],"\n",["$","$L1d",null,{"as":"h3","id":"为什么需要","children":"为什么需要"}],"\n",["$","p",null,{"children":"同一行一秒内可能改几十次，Kafka 里就有几十条消息。全量写 Elasticsearch 是写放大，且大多数中间状态下游根本不关心，只要最终值。窗口合并把同一 key 在短窗口内的多条变更压成最后一条，窗口结束只写一次。"}],"\n",["$","$L1d",null,{"as":"h3","id":"合并的本质","children":"合并的本质"}],"\n",["$","p",null,{"children":"per-key 缓冲最新值，窗口到期批量写出："}],"\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f"]}]]}],["$L50","$L51"],"$L52"]}],"p":"$@53","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/kafka/Debezium%2520%25E6%25B6%2588%25E8%25B4%25B9%25E4%25B8%258E%25E4%25B8%258B%25E6%25B8%25B8%25E5%2590%258C%25E6%25AD%25A5","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L55",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L57",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$58",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Debezium 消费与下游同步 | Journal"}],["$","meta","1",{"property":"og:title","content":"Debezium 消费与下游同步 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Debezium 消费与下游同步 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@59","v":null,"s":"$d"}},"u":"$@5a","b":"Xz7dCtox-_1_wWwaEf6-F"}
-5b:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-5c:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
-7b:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L55",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L57",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$58",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Debezium 消费与下游同步 | Journal"}],["$","meta","1",{"property":"og:title","content":"Debezium 消费与下游同步 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Debezium 消费与下游同步 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/kafka/Debezium%20%E6%B6%88%E8%B4%B9%E4%B8%8E%E4%B8%8B%E6%B8%B8%E5%90%8C%E6%AD%A5/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@59","v":null,"s":"$d"}},"u":"$@5a","b":"0tOV10k36JsCatdbLwDvX"}
+5b:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+5c:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+7b:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1e:["$","ol",null,{"children":["\n",["$","li",null,{"children":"消费到一条变更，按 key 更新缓冲区里该 key 的最新值（旧值被覆盖）。"}],"\n",["$","li",null,{"children":"窗口到期，把缓冲区所有 key 的最新值批量写下游。"}],"\n",["$","li",null,{"children":"写成功后提交位移，清空缓冲区。"}],"\n"]}]
 1f:["$","p",null,{"children":"合并的前提是同一 key 同一分区（顺序保证已解决），否则窗口内的先后无法确定。"}]
 20:["$","$L1d",null,{"as":"h3","id":"位移提交的安全模型关键坑","children":"位移提交的安全模型（关键坑）"}]
@@ -86,8 +86,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 4d:["$","p",null,{"children":"无论哪种，底线一致：顺序靠分区加位移，写入靠幂等，失败靠重试加死信，外部副作用尽量挪出 Streams。"}]
 4e:["$","$L1d",null,{"as":"h2","id":"参考来源","children":"参考来源"}]
 4f:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","$L1c",null,{"href":"https://docs.confluent.io/platform/current/streams/developer-guide/index.html","children":"Kafka Streams Developer Guide"}],"：窗口聚合、状态存储与 EOS。"]}],"\n",["$","li",null,{"children":[["$","$L1c",null,{"href":"https://kafka.apache.org/documentation/#producerconfigs","children":"Kafka Producer 配置：delivery.timeout.ms 与 retries"}],"：生产者重试与超时语义。"]}],"\n",["$","li",null,{"children":[["$","$L1c",null,{"href":"https://debezium.io/documentation/reference/stable/connectors/postgresql.html","children":"Debezium：PostgreSQL 连接器"}],"：before/after/op 字段语义。"]}],"\n",["$","li",null,{"children":[["$","$L1c",null,{"href":"https://docs.confluent.io/kafka-connectors/elasticsearch/current/overview.html","children":"Elasticsearch Sink Connector"}],"：从 Kafka topic 写 ES，内置重试与死信。"]}],"\n"]}]
-50:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-51:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+50:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+51:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 52:["$","$L7b",null,{"children":["$","$58",null,{"name":"Next.MetadataOutlet","children":"$@7c"}]}]
 5a:true
 d:300

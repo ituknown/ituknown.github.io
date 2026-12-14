@@ -1,30 +1,30 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 2e:"ViewportBoundary"
-2f:I[92646,["$4","$5","$6","$7","$8"],"$2e"]
+2f:I[792646,["$4","$5","$6","$7","$8"],"$2e"]
 30:"MetadataBoundary"
-31:I[92646,["$4","$5","$6","$7","$8"],"$30"]
+31:I[792646,["$4","$5","$6","$7","$8"],"$30"]
 32:"$Sreact.suspense"
 c:X
 c:C
@@ -32,8 +32,8 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[],"children":[["$","$L15",null,{"children":"配置文件正确使用姿势"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF.mdx"}]]}],["$","$L1b",null,{"children":[["$","p",null,{"children":["通常，我们在做环境配置时一般都是将变量信息直接写到 ",["$","code",null,{"children":"/etc/profile"}]," 或 ",["$","code",null,{"children":"~/.profile"}]," 文件中。比如环境变量、",["$","code",null,{"children":"alias"}]," 命令等。"]}],"\n",["$","p",null,{"children":["但其实你发现，如果配置特别多的话（如有上百个配置），就会变得很难整理了。一个 ",["$","code",null,{"children":"profile"}]," 文件既有 ",["$","code",null,{"children":"alias"}]," 配置又有 ",["$","code",null,{"children":"export"}]," 配置，总有种感觉很乱的错觉。"]}],"\n",["$","p",null,{"children":["正确的做法是将不同的命令配置到不同的文件中，之后由 ",["$","code",null,{"children":"profile"}]," 文件统一加载。如 ",["$","code",null,{"children":"alias"}]," 相关的命令统一放到 ",["$","code",null,{"children":"bash_alias.sh"}]," 文件中，",["$","code",null,{"children":"export"}]," 变量相关的配置统一放到 ",["$","code",null,{"children":"bash_env.sh"}]," 文件中"]}],"\n",["$","p",null,{"children":["比如在做用户级别的配置时，我一般都是在用户目录下创建一个 ",["$","code",null,{"children":".profile.d"}]," 目录："]}],"\n",["$","$L1c",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"m 4,4 a 1,1 0 0 0 -0.7070312,0.2929687 1,1 0 0 0 0,1.4140625 L 8.5859375,11 3.2929688,16.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140624,0 l 5.9999998,-6 a 1.0001,1.0001 0 0 0 0,-1.414062 L 4.7070312,4.2929687 A 1,1 0 0 0 4,4 Z m 8,14 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 8 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z\" fill=\"currentColor\" /></svg>","children":["$","$L1d",null,{"children":["$","code",null,{"children":["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"$$"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" mkdir"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" ~/.profile.d"}]]}]}]}]}],"\n",["$","p",null,{"children":["在该目录下统一做环境配置，在该目录下创建多个 ",["$","code",null,{"children":".sh"}]," 文件，每个文件只配置自己的信息，这样分工就很明确。如："]}],"\n",["$","$L1c",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"m 4,4 a 1,1 0 0 0 -0.7070312,0.2929687 1,1 0 0 0 0,1.4140625 L 8.5859375,11 3.2929688,16.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140624,0 l 5.9999998,-6 a 1.0001,1.0001 0 0 0 0,-1.414062 L 4.7070312,4.2929687 A 1,1 0 0 0 4,4 Z m 8,14 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 8 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z\" fill=\"currentColor\" /></svg>","children":["$","$L1d",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"$$"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" ls"}],"$L1e"]}],"\n","$L1f","\n","$L20","\n","$L21"]}]}]}],"\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29"]}]]}],["$L2a","$L2b"],"$L2c"]}],"p":"$@2d","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"system/linux/Shell%2520%25E7%259F%25A5%25E8%25AF%2586/%25E9%2585%258D%25E7%25BD%25AE%25E6%2596%2587%25E4%25BB%25B6%25E6%25AD%25A3%25E7%25A1%25AE%25E4%25BD%25BF%25E7%2594%25A8%25E5%25A7%25BF%25E5%258A%25BF","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"配置文件正确使用姿势 | Journal"}],["$","meta","1",{"property":"og:title","content":"配置文件正确使用姿势 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"配置文件正确使用姿势 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@33","v":null,"s":"$d"}},"u":"$@34","b":"Xz7dCtox-_1_wWwaEf6-F"}
-35:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"配置文件正确使用姿势 | Journal"}],["$","meta","1",{"property":"og:title","content":"配置文件正确使用姿势 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"配置文件正确使用姿势 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/system/linux/Shell%20%E7%9F%A5%E8%AF%86/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@33","v":null,"s":"$d"}},"u":"$@34","b":"0tOV10k36JsCatdbLwDvX"}
+35:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1e:["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" ~/.profile.d"}]
 1f:["$","span",null,{"className":"line"}]
 20:["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"bash_alias.sh"}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":" # 用于配置 alias  命令"}]]}]
@@ -46,8 +46,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 27:["$","p",null,{"children":"感觉是不是清晰多了~"}]
 28:["$","p",null,{"children":"--"}]
 29:["$","p",null,{"children":["对于配置系统级别的命令就简单很多了，直接将配置写到 ",["$","code",null,{"children":"/etc/profile.d/*.sh"}]," 文件即可。因为在 ",["$","code",null,{"children":"/etc/profile"}]," 文件中也有一段加载 ",["$","code",null,{"children":"/etc/profile.d/*.sh"}]," 脚本的命令。具体可以看下 ",["$","code",null,{"children":"/etc/profile"}]," 文件内容~"]}]
-2a:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-2b:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+2a:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+2b:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 2c:["$","$L35",null,{"children":["$","$32",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
 34:true
 d:300

@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 6b:"ViewportBoundary"
-6c:I[92646,["$4","$5","$6","$7","$8"],"$6b"]
+6c:I[792646,["$4","$5","$6","$7","$8"],"$6b"]
 6d:"MetadataBoundary"
-6e:I[92646,["$4","$5","$6","$7","$8"],"$6d"]
+6e:I[792646,["$4","$5","$6","$7","$8"],"$6d"]
 6f:"$Sreact.suspense"
 c:X
 c:C
@@ -33,8 +33,8 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#前言","title":"前言"},{"depth":2,"url":"#beannamegenerator-接口","title":"BeanNameGenerator 接口"},{"depth":3,"url":"#annotationbeannamegenerator-策略类","title":"AnnotationBeanNameGenerator 策略类"},{"depth":3,"url":"#defaultbeannamegenerator","title":"DefaultBeanNameGenerator"},{"depth":2,"url":"#自定义-beanname-生成策略","title":"自定义 BeanName 生成策略"},{"depth":3,"url":"#javaconfig","title":"JavaConfig"},{"depth":3,"url":"#xml","title":"XML"},{"depth":2,"url":"#总结","title":"总结"}],"children":[["$","$L15",null,{"children":"使用 BeanNameGenerator 改变 BeanName 生成策略"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5.mdx"}]]}],["$","$L1b",null,{"children":[["$","$L1c",null,{"as":"h2","id":"前言","children":"前言"}],"\n",["$","p",null,{"children":"使用了这么久的Spring，你有没有想过Bean的名称是怎么得到的？"}],"\n",["$","p",null,{"children":"我们都知道，基于JavaConfig的配置形式，如果没有显示的设置Bean的名称那么Spring默认会采用类的首字母名称来作为Bean的名称，示例："}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Component"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"("}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"userService\""}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":")  "}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// <== 指定Bean名称"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"public"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":" class"}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" UserService"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"{"}]]}],"\n",["$","span",null,{"className":"line"}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"}"}]}],"\n",["$","span",null,{"className":"line"}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"@"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"Component"}],"$L1f"]}],"\n","$L20","\n","$L21","\n","$L22"]}]}]}],"\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66"]}]]}],["$L67","$L68"],"$L69"]}],"p":"$@6a","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/spring/%25E4%25BD%25BF%25E7%2594%25A8%2520BeanNameGenerator%2520%25E6%2594%25B9%25E5%258F%2598%2520BeanName%2520%25E7%2594%259F%25E6%2588%2590%25E7%25AD%2596%25E7%2595%25A5","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L6c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L6e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"使用 BeanNameGenerator 改变 BeanName 生成策略 | Journal"}],["$","meta","1",{"property":"og:title","content":"使用 BeanNameGenerator 改变 BeanName 生成策略 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"使用 BeanNameGenerator 改变 BeanName 生成策略 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@70","v":null,"s":"$d"}},"u":"$@71","b":"Xz7dCtox-_1_wWwaEf6-F"}
-139:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L6c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L6e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"使用 BeanNameGenerator 改变 BeanName 生成策略 | Journal"}],["$","meta","1",{"property":"og:title","content":"使用 BeanNameGenerator 改变 BeanName 生成策略 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"使用 BeanNameGenerator 改变 BeanName 生成策略 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/spring/%E4%BD%BF%E7%94%A8%20BeanNameGenerator%20%E6%94%B9%E5%8F%98%20BeanName%20%E7%94%9F%E6%88%90%E7%AD%96%E7%95%A5/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@70","v":null,"s":"$d"}},"u":"$@71","b":"0tOV10k36JsCatdbLwDvX"}
+139:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1f:["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"  // <== 不指定Bean名称, Spring会默认设置Bean的名称为 userService"}]
 20:["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"public"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":" class"}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" UserService"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"{"}]]}]
 21:["$","span",null,{"className":"line"}]
@@ -107,8 +107,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 64:["$","p",null,{"children":["找到实现类之后只需要大概浏览一下注释即可知道 XML 走的是 ",["$","code",null,{"children":"DefaultBeanNameGenerator"}]," 策略，注解走的是 ",["$","code",null,{"children":"AnnotationBeanNameGenerator"}]," 策略。然后再在重写的方法上进行 Debug 调试，查找调用链信息即可之上上一步、上上一步、上上上一步走的是哪一个方法，这样我们反向查找就能从开始一步一步走到这个方法，这一直走下来就是一个流程了。"]}]
 65:["$","p",null,{"children":["$","img",null,{"src":"https://media.ituknown.org/spring-media/BeanNameGenerator/AnnotationBeanNameGeneratorDebug.webp","alt":"","loading":"lazy","decoding":"async","className":"rounded-lg"}]}]
 66:["$","p",null,{"children":"所以，学习 Spring 源码这也是一种方式啊🥳🥳🥳🥳"}]
-67:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-68:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+67:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+68:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 69:["$","$L139",null,{"children":["$","$6f",null,{"name":"Next.MetadataOutlet","children":"$@13a"}]}]
 71:true
 d:300

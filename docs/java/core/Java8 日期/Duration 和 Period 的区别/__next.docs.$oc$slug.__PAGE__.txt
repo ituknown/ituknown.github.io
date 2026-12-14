@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 3f:"ViewportBoundary"
-40:I[92646,["$4","$5","$6","$7","$8"],"$3f"]
+40:I[792646,["$4","$5","$6","$7","$8"],"$3f"]
 41:"MetadataBoundary"
-42:I[92646,["$4","$5","$6","$7","$8"],"$41"]
+42:I[792646,["$4","$5","$6","$7","$8"],"$41"]
 43:"$Sreact.suspense"
 c:X
 c:C
@@ -33,8 +33,8 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#核心区别","title":"核心区别"},{"depth":2,"url":"#duration","title":"Duration"},{"depth":2,"url":"#period","title":"Period"},{"depth":2,"url":"#getdays-不是实际天数","title":"getDays 不是实际天数"},{"depth":2,"url":"#选用","title":"选用"}],"children":[["$","$L15",null,{"children":"Duration 和 Period 的区别"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB.mdx"}]]}],["$","$L1b",null,{"children":[["$","p",null,{"children":[["$","code",null,{"children":"Duration"}]," 表示基于秒、纳秒的",["$","strong",null,{"children":"时间量"}],"（time-based amount），如\"2 小时 30 分\"；",["$","code",null,{"children":"Period"}]," 表示基于年、月、日的",["$","strong",null,{"children":"日期量"}],"（date-based amount），如\"2 个月 14 天\"。两者都不可变、都表示\"一段时间\"，但单位和精度不同。"]}],"\n",["$","$L1c",null,{"as":"h2","id":"核心区别","children":"核心区别"}],"\n",["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"维度"}],["$","th",null,{"children":"Duration"}],["$","th",null,{"children":"Period"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":"单位"}],["$","td",null,{"children":"秒、纳秒（精确）"}],["$","td",null,{"children":"年、月、日（日历）"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"字符串"}],["$","td",null,{"children":[["$","code",null,{"children":"PT2H30M45S"}],"（",["$","code",null,{"children":"PT"}]," 前缀）"]}],["$","td",null,{"children":[["$","code",null,{"children":"P2M14D"}],"（",["$","code",null,{"children":"P"}]," 前缀）"]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"between"}]," 接受"]}],["$","td",null,{"children":["带时间的类型（",["$","code",null,{"children":"LocalTime"}]," / ",["$","code",null,{"children":"LocalDateTime"}]," / ",["$","code",null,{"children":"Instant"}]," / ",["$","code",null,{"children":"OffsetDateTime"}]," / ",["$","code",null,{"children":"ZonedDateTime"}],"）"]}],["$","td",null,{"children":[["$","code",null,{"children":"LocalDate"}],"（含日期）"]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"跨月计算"}],["$","td",null,{"children":"按精确秒数换算"}],["$","td",null,{"children":"按日历，月天数不固定"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"适用"}],["$","td",null,{"children":"计时、超时、倒计时"}],["$","td",null,{"children":"年龄、账期、订阅周期"}]]}]]}]]}]}],"\n",["$","$L1c",null,{"as":"h2","id":"duration","children":"Duration"}],"\n",["$","p",null,{"children":"创建与表示："}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"Duration."}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"ofHours"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"("}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"2"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":");              "}],"$L1f"]}],"\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25"]}]}]}],"\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a"]}]]}],["$L3b","$L3c"],"$L3d"]}],"p":"$@3e","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/core/Java8%2520%25E6%2597%25A5%25E6%259C%259F/Duration%2520%25E5%2592%258C%2520Period%2520%25E7%259A%2584%25E5%258C%25BA%25E5%2588%25AB","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L40",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L42",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$43",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Duration 和 Period 的区别 | Journal"}],["$","meta","1",{"property":"og:title","content":"Duration 和 Period 的区别 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Duration 和 Period 的区别 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@44","v":null,"s":"$d"}},"u":"$@45","b":"Xz7dCtox-_1_wWwaEf6-F"}
-60:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L40",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L42",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$43",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Duration 和 Period 的区别 | Journal"}],["$","meta","1",{"property":"og:title","content":"Duration 和 Period 的区别 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Duration 和 Period 的区别 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/Duration%20%E5%92%8C%20Period%20%E7%9A%84%E5%8C%BA%E5%88%AB/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@44","v":null,"s":"$d"}},"u":"$@45","b":"0tOV10k36JsCatdbLwDvX"}
+60:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1f:["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// PT2H"}]
 20:["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"Duration."}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"ofMinutes"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"("}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"90"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":");           "}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// PT1H30M（自动归一到小时）"}]]}]
 21:["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"Duration."}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"ofSeconds"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"("}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"90"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":");           "}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// PT1M30S"}]]}]
@@ -63,8 +63,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 38:["$","p",null,{"children":[["$","code",null,{"children":"Duration"}]," 侧的 ",["$","code",null,{"children":"toDays()"}]," 是把总秒数除以 86400，得到的也是实际天数（但不接受 ",["$","code",null,{"children":"LocalDate"}],"）。混淆 ",["$","code",null,{"children":"Period.getDays"}]," 与实际天数是常见 bug 来源：要\"日历意义上的年月日差\"用 ",["$","code",null,{"children":"Period"}],"，要\"绝对天数\"用 ",["$","code",null,{"children":"ChronoUnit.DAYS"}]," 或 ",["$","code",null,{"children":"Duration"}],"。"]}]
 39:["$","$L1c",null,{"as":"h2","id":"选用","children":"选用"}]
 3a:["$","ul",null,{"children":["\n",["$","li",null,{"children":["计时、超时、限流、倒计时：用 ",["$","code",null,{"children":"Duration"}],"（基于秒，精度稳定，不受月份长度影响）。"]}],"\n",["$","li",null,{"children":["年龄、账期、订阅周期、合同期：用 ",["$","code",null,{"children":"Period"}],"（按日历年月日，符合人对\"几个月\"的直觉）。"]}],"\n",["$","li",null,{"children":["两个日期相差几天：用 ",["$","code",null,{"children":"ChronoUnit.DAYS.between"}],"，不要用 ",["$","code",null,{"children":"Period.getDays"}],"。"]}],"\n"]}]
-3b:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-3c:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+3b:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+3c:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 3d:["$","$L60",null,{"children":["$","$43",null,{"name":"Next.MetadataOutlet","children":"$@61"}]}]
 45:true
 d:300

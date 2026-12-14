@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 6f:"ViewportBoundary"
-70:I[92646,["$4","$5","$6","$7","$8"],"$6f"]
+70:I[792646,["$4","$5","$6","$7","$8"],"$6f"]
 71:"MetadataBoundary"
-72:I[92646,["$4","$5","$6","$7","$8"],"$71"]
+72:I[792646,["$4","$5","$6","$7","$8"],"$71"]
 73:"$Sreact.suspense"
 c:X
 c:C
@@ -33,10 +33,10 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#前言","title":"前言"},{"depth":2,"url":"#修改当前账号密码","title":"修改当前账号密码"},{"depth":2,"url":"#设置密码立即过期首次登录强制修改密码only-root","title":"设置密码立即过期/首次登录强制修改密码（Only Root）"},{"depth":2,"url":"#删除指定账号密码only-root","title":"删除指定账号密码（Only Root）"},{"depth":2,"url":"#锁定账号only-root","title":"锁定账号（Only Root）"},{"depth":2,"url":"#取消锁定账号only-root","title":"取消锁定账号（Only Root）"},{"depth":2,"url":"#查看密码状态","title":"查看密码状态"}],"children":[["$","$L15",null,{"children":"passwd 命令"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4.mdx"}]]}],["$","$L1b",null,{"children":[["$","$L1c",null,{"as":"h2","id":"前言","children":"前言"}],"\n",["$","p",null,{"children":[["$","code",null,{"children":"passwd"}]," 命令主要用户修改账号密码，该命令在平时使用时主要有如下两种形式语法："]}],"\n",["$","p",null,{"children":[["$","span",null,{"className":"katex","children":[["$","span",null,{"className":"katex-mathml","children":["$","math",null,{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics",null,{"children":[["$","mrow",null,{"children":["$","mn",null,{"children":"1."}]}],["$","annotation",null,{"encoding":"application/x-tex","children":"1."}]]}]}]}],["$","span",null,{"className":"katex-html","aria-hidden":"true","children":["$","span",null,{"className":"base","children":[["$","span",null,{"className":"strut","style":{"height":"0.6444em"}}],["$","span",null,{"className":"mord","children":"1."}]]}]}]]}]," 修改自己的密码："]}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"m 4,4 a 1,1 0 0 0 -0.7070312,0.2929687 1,1 0 0 0 0,1.4140625 L 8.5859375,11 3.2929688,16.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140624,0 l 5.9999998,-6 a 1.0001,1.0001 0 0 0 0,-1.414062 L 4.7070312,4.2929687 A 1,1 0 0 0 4,4 Z m 8,14 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 8 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":["$","span",null,{"className":"line","children":["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"passwd"}]}]}]}]}],"\n",["$","p",null,{"children":"这种语法不加任何参数，用于修改当前账号的密码，也是平时使用最多的命令方式！"}],"\n",["$","p",null,{"children":[["$","span",null,{"className":"katex","children":[["$","span",null,{"className":"katex-mathml","children":["$","math",null,{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics",null,{"children":[["$","mrow",null,{"children":["$","mn",null,{"children":"2."}]}],["$","annotation",null,{"encoding":"application/x-tex","children":"2."}]]}]}]}],["$","span",null,{"className":"katex-html","aria-hidden":"true","children":["$","span",null,{"className":"base","children":[["$","span",null,{"className":"strut","style":{"height":"0.6444em"}}],["$","span",null,{"className":"mord","children":"2."}]]}]}]]}]," 修改指定用户密码："]}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"m 4,4 a 1,1 0 0 0 -0.7070312,0.2929687 1,1 0 0 0 0,1.4140625 L 8.5859375,11 3.2929688,16.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140624,0 l 5.9999998,-6 a 1.0001,1.0001 0 0 0 0,-1.414062 L 4.7070312,4.2929687 A 1,1 0 0 0 4,4 Z m 8,14 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 8 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z\" fill=\"currentColor\" /></svg>","children":"$L1f"}],"\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a"]}]]}],["$L6b","$L6c"],"$L6d"]}],"p":"$@6e","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"system/linux/%25E7%2594%25A8%25E6%2588%25B7%25E4%25B8%258E%25E6%259D%2583%25E9%2599%2590%25E7%25B3%25BB%25E7%25BB%259F/passwd%2520%25E5%2591%25BD%25E4%25BB%25A4","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L70",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L72",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$73",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"passwd 命令 | Journal"}],["$","meta","1",{"property":"og:title","content":"passwd 命令 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"passwd 命令 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@74","v":null,"s":"$d"}},"u":"$@75","b":"Xz7dCtox-_1_wWwaEf6-F"}
-76:I[94677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L70",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L72",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$73",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"passwd 命令 | Journal"}],["$","meta","1",{"property":"og:title","content":"passwd 命令 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"passwd 命令 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/passwd%20%E5%91%BD%E4%BB%A4/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@74","v":null,"s":"$d"}},"u":"$@75","b":"0tOV10k36JsCatdbLwDvX"}
+76:I[894677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
 86:I[20563,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-87:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+87:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1f:["$","$L1e",null,{"children":["$","code",null,{"children":["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"sudo"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" passwd"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":" [options] [username]"}]]}]}]}]
 20:["$","p",null,{"children":["这个语法只有具有超级管理员权限的用户才能使用（一般指的就是 ",["$","code",null,{"children":"root"}]," 用户），因为该语法用于给其他用户修改密码，所以在使用时一定要注意千万不能省略 ",["$","code",null,{"children":"[username]"}]," 参数。如果省略了该参数就变成了修改超级管理员自己的密码了。"]}]
 21:["$","p",null,{"children":["实际上第二种语法在平时使用的不过，也不推荐使用，因为这种语法就是管理员修改其他用户的密码，使用起来效率及其底下。如果你真的想给其他用户修改密码，那我推荐你使用 ",["$","$L76",null,{"href":"/docs/system/linux/%E7%94%A8%E6%88%B7%E4%B8%8E%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F/chpasswd%20%E5%91%BD%E4%BB%A4%E4%B8%8E%E6%89%B9%E9%87%8F%E5%88%9B%E5%BB%BA%E8%B4%A6%E6%88%B7","children":"chpasswd命令"}],"。"]}]
@@ -113,8 +113,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 68:["$","p",null,{"children":"这回是不是一目了然了？"}]
 69:["$","p",null,{"children":"--"}]
 6a:["$","p",null,{"children":"完结，撒花🎉🎉🎉~"}]
-6b:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-6c:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+6b:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+6c:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 6d:["$","$L87",null,{"children":["$","$73",null,{"name":"Next.MetadataOutlet","children":"$@88"}]}]
 75:true
 d:300

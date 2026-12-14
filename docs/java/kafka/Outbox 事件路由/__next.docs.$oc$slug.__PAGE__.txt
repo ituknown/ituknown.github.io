@@ -1,30 +1,30 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
 8d:"ViewportBoundary"
-8e:I[92646,["$4","$5","$6","$7","$8"],"$8d"]
+8e:I[792646,["$4","$5","$6","$7","$8"],"$8d"]
 8f:"MetadataBoundary"
-90:I[92646,["$4","$5","$6","$7","$8"],"$8f"]
+90:I[792646,["$4","$5","$6","$7","$8"],"$8f"]
 91:"$Sreact.suspense"
 c:X
 c:C
@@ -32,11 +32,11 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#直接发送消息到-kafka-有什么问题","title":"直接发送消息到 Kafka 有什么问题"},{"depth":2,"url":"#outbox-模式先写库再投递","title":"Outbox 模式：先写库，再投递"},{"depth":2,"url":"#第一步设计-outbox-表","title":"第一步：设计 outbox 表"},{"depth":2,"url":"#第二步准备账号与-publication","title":"第二步：准备账号与 publication"},{"depth":2,"url":"#第三步注册连接器","title":"第三步：注册连接器"},{"depth":3,"url":"#configtopicprefix","title":"config.topic.prefix"},{"depth":3,"url":"#configtransforms","title":"config.transforms"},{"depth":3,"url":"#configtransformsoutboxtype","title":"config.transforms.outbox.type"},{"depth":3,"url":"#configtransformsoutboxtablefieldeventid","title":"config.transforms.outbox.table.field.event.id"},{"depth":3,"url":"#configtransformsoutboxtablefieldeventkey","title":"config.transforms.outbox.table.field.event.key"},{"depth":3,"url":"#configtransformsoutboxtablefieldeventpayload","title":"config.transforms.outbox.table.field.event.payload"},{"depth":3,"url":"#configtransformsoutboxroutebyfield","title":"config.transforms.outbox.route.by.field"},{"depth":3,"url":"#configtransformsoutboxroutetopicreplacement","title":"config.transforms.outbox.route.topic.replacement"},{"depth":3,"url":"#configtransformsoutboxtablefieldsadditionalplacement","title":"config.transforms.outbox.table.fields.additional.placement"},{"depth":3,"url":"#configtransformsoutboxtableexpandjsonpayload","title":"config.transforms.outbox.table.expand.json.payload"},{"depth":3,"url":"#transformsoutboxtablefieldeventtimestamp","title":"transforms.outbox.table.field.event.timestamp"},{"depth":2,"url":"#第四步数据验证","title":"第四步：数据验证"},{"depth":3,"url":"#41-插入事件","title":"4.1 插入事件"},{"depth":3,"url":"#42-更新与删除不产生事件","title":"4.2 更新与删除：不产生事件"},{"depth":3,"url":"#43-新聚合类型自动路由新-topic","title":"4.3 新聚合类型：自动路由新 topic"},{"depth":3,"url":"#44-存量数据","title":"4.4 存量数据"},{"depth":2,"url":"#消息结构速查","title":"消息结构速查"},{"depth":2,"url":"#踩坑总结与最佳实践","title":"踩坑总结与最佳实践"},{"depth":2,"url":"#参考来源","title":"参考来源"}],"children":[["$","$L15",null,{"children":"Outbox 事件路由"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1.mdx"}]]}],["$","$L1b",null,{"children":[["$","$L1c",null,{"as":"h2","id":"直接发送消息到-kafka-有什么问题","children":"直接发送消息到 Kafka 有什么问题"}],"\n",["$","p",null,{"children":"一个典型的业务动作往往是“更新数据库，再发一条消息通知下游”：订单支付成功，更新订单状态的同时往消息队列发一条“订单已支付”。这两个动作分属数据库与消息中间件，没法放进同一个事务，于是无论先做哪个，都有失败窗口："}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"先发消息、后写库"}],"：写库失败（约束冲突、连接中断、进程崩溃），消息已经出去，下游收到一条并不存在的“幽灵事件”。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"先写库、后发消息"}],"：发消息失败（网络抖动、broker 不可用），这条业务变更永远不会被下游感知，数据悄悄不一致。"]}],"\n"]}],"\n",["$","p",null,{"children":"这就是双写问题：两个系统各写一半，没有机制保证“同时成功或同时失败”。用分布式事务强行包裹两边，性能与可用性的代价在绝大多数场景不可接受。"}],"\n",["$","$L1c",null,{"as":"h2","id":"outbox-模式先写库再投递","children":"Outbox 模式：先写库，再投递"}],"\n",["$","p",null,{"children":"解法是把“发消息”拆成两步：业务本地事务里只做“更新业务表、往发件箱表插一条待发记录”，两步同事务，要么都成功要么都回滚；事务提交后，再由独立的投递器把发件箱里的记录发布到消息队列："}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":"$L1e"}],"\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88"]}]]}],["$L89","$L8a"],"$L8b"]}],"p":"$@8c","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/kafka/Outbox%2520%25E4%25BA%258B%25E4%25BB%25B6%25E8%25B7%25AF%25E7%2594%25B1","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L8e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L90",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$91",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Outbox 事件路由 | Journal"}],["$","meta","1",{"property":"og:title","content":"Outbox 事件路由 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Outbox 事件路由 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@92","v":null,"s":"$d"}},"u":"$@93","b":"Xz7dCtox-_1_wWwaEf6-F"}
-94:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
-a3:I[94677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L8e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L90",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$91",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Outbox 事件路由 | Journal"}],["$","meta","1",{"property":"og:title","content":"Outbox 事件路由 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"Outbox 事件路由 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/kafka/Outbox%20%E4%BA%8B%E4%BB%B6%E8%B7%AF%E7%94%B1/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@92","v":null,"s":"$d"}},"u":"$@93","b":"0tOV10k36JsCatdbLwDvX"}
+94:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+a3:I[894677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
 a4:I[20563,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-dd:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+dd:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1e:["$","$L94",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":["$","span",null,{"children":"BEGIN;"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  UPDATE 订单表 SET 支付状态 = 已支付 WHERE 订单号 = ...;"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  INSERT INTO outbox (聚合类型, 聚合标识, 事件类型, 事件内容) VALUES (...);"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"COMMIT;"}]}]]}]}]
 1f:["$","p",null,{"children":["$","img",null,{"src":"https://media.ituknown.org/kafka-media/cdc-outbox-event-router/outbox-inbox-flow.png","alt":"Outbox 与 Inbox 可靠投递链路","loading":"lazy","decoding":"async","className":"rounded-lg"}]}]
 20:["$","p",null,{"children":"上图就是完整链路：生产方在本地事务中写业务表与发件箱（左虚线框），投递器把待发消息发布到消息队列，消费端先落收件箱去重、再在本地事务中完成业务处理（右虚线框）。两个虚线框是仅有的两处本地事务边界，整个方案不依赖分布式事务。"}]
@@ -144,8 +144,8 @@ dd:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 86:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"事件内容是契约"}],"：字段只增不改语义，消费端按需取字段，做到新增字段不破坏老消费者。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"同一事务写入"}],"：业务表变更与 outbox 插入必须在同一事务，这是模式的一致性根基。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"幂等消费"}],"：至少一次投递语义下，重复不可避免，消费端用 header 里的 ",["$","code",null,{"children":"id"}]," 做去重。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"及时清理"}],"：outbox 表只增不减会持续膨胀，事件确认投递后由后台任务定期清理（清理不产生事件，放心删）。"]}],"\n"]}]
 87:["$","$L1c",null,{"as":"h2","id":"参考来源","children":"参考来源"}]
 88:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","$La3",null,{"href":"https://debezium.io/documentation/reference/stable/transformations/outbox-event-router.html","children":"Debezium: Outbox Event Router"}],"：路由器全部配置项、默认值与 jsonb 展开行为说明。"]}],"\n",["$","li",null,{"children":[["$","$La3",null,{"href":"https://microservices.io/patterns/data/transactional-outbox.html","children":"Transactional Outbox 模式"}],"：模式的动机与一般化描述。"]}],"\n",["$","li",null,{"children":[["$","$La3",null,{"href":"/docs/java/kafka/PostgreSQL%20%E8%BF%9E%E6%8E%A5%E5%99%A8","children":"PostgreSQL 连接器"}],"：本文的前置篇，账号、publication、通用配置项的细节都在其中。"]}],"\n"]}]
-89:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-8a:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+89:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+8a:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 8b:["$","$Ldd",null,{"children":["$","$91",null,{"name":"Next.MetadataOutlet","children":"$@de"}]}]
 93:true
 d:300

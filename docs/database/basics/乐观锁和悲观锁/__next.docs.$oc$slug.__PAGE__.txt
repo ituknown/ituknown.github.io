@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 4a:"ViewportBoundary"
-4b:I[92646,["$4","$5","$6","$7","$8"],"$4a"]
+4b:I[792646,["$4","$5","$6","$7","$8"],"$4a"]
 4c:"MetadataBoundary"
-4d:I[92646,["$4","$5","$6","$7","$8"],"$4c"]
+4d:I[792646,["$4","$5","$6","$7","$8"],"$4c"]
 4e:"$Sreact.suspense"
 c:X
 c:C
@@ -33,8 +33,8 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#乐观锁","title":"乐观锁"},{"depth":3,"url":"#使用版本号version实现乐观锁","title":"使用版本号（version）实现乐观锁"},{"depth":3,"url":"#使用时间戳timestamp实现乐观锁","title":"使用时间戳（timestamp）实现乐观锁"},{"depth":3,"url":"#乐观锁的适用场景","title":"乐观锁的适用场景"},{"depth":2,"url":"#悲观锁","title":"悲观锁"},{"depth":3,"url":"#select--for-update","title":["$","code",null,{"children":"SELECT ... FOR UPDATE"}]},{"depth":3,"url":"#示例","title":"示例"},{"depth":3,"url":"#悲观锁的适用场景","title":"悲观锁的适用场景"}],"children":[["$","$L15",null,{"children":"乐观锁和悲观锁"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81.mdx"}]]}],["$","$L1b",null,{"children":[["$","$L1c",null,{"as":"h2","id":"乐观锁","children":"乐观锁"}],"\n",["$","p",null,{"children":"乐观锁认为，事务之间的冲突很少发生。它不依赖数据库的锁定机制，而是在更新数据时检查数据是否被其他事务修改过。"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":"如果数据还未被修改，则能更新成功；"}],"\n",["$","li",null,{"children":"否则会更新失败，就需要重新获取最新数据再次尝试更新。"}],"\n"]}],"\n",["$","p",null,{"children":"乐观锁说直接点就是使用一个字段做 WHERE 的条件，最主流的实现方法是通过版本号（version）或者时间戳（timestamp）字段，当然也可以使用任意业务字段！"}],"\n",["$","$L1c",null,{"as":"h3","id":"使用版本号version实现乐观锁","children":"使用版本号（version）实现乐观锁"}],"\n",["$","p",null,{"children":["在数据表中增加一个名为 ",["$","code",null,{"children":"version"}]," 的整数类型字段，初始值为 0。"]}],"\n",["$","p",null,{"children":[["$","span",null,{"className":"katex","children":[["$","span",null,{"className":"katex-mathml","children":["$","math",null,{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics",null,{"children":[["$","mrow",null,{"children":["$","mn",null,{"children":"1."}]}],["$","annotation",null,{"encoding":"application/x-tex","children":"1."}]]}]}]}],["$","span",null,{"className":"katex-html","aria-hidden":"true","children":["$","span",null,{"className":"base","children":[["$","span",null,{"className":"strut","style":{"height":"0.6444em"}}],["$","span",null,{"className":"mord","children":"1."}]]}]}]]}]," 查询数据时，一并将 ",["$","code",null,{"children":"version"}]," 字段读取出来。",["$","br",null,{}],"\n",["$","span",null,{"className":"katex","children":[["$","span",null,{"className":"katex-mathml","children":["$","math",null,{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics",null,{"children":[["$","mrow",null,{"children":["$","mn",null,{"children":"2."}]}],["$","annotation",null,{"encoding":"application/x-tex","children":"2."}]]}]}]}],["$","span",null,{"className":"katex-html","aria-hidden":"true","children":["$","span",null,{"className":"base","children":[["$","span",null,{"className":"strut","style":{"height":"0.6444em"}}],["$","span",null,{"className":"mord","children":"2."}]]}]}]]}]," 更新数据时，将 ",["$","code",null,{"children":"version"}]," 字段的值加 1，并将其作为 ",["$","code",null,{"children":"WHERE"}]," 条件的一部分，与之前读取到的 ",["$","code",null,{"children":"version"}]," 值进行比较。"]}],"\n",["$","p",null,{"children":["假设有一个 ",["$","code",null,{"children":"products"}]," 表："]}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":["$L1f","$L20","$L21","$L22"]}],"\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27"]}]}]}],"\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45"]}]]}],["$L46","$L47"],"$L48"]}],"p":"$@49","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"database/basics/%25E4%25B9%2590%25E8%25A7%2582%25E9%2594%2581%25E5%2592%258C%25E6%2582%25B2%25E8%25A7%2582%25E9%2594%2581","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L4b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L4d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$4e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"乐观锁和悲观锁 | Journal"}],["$","meta","1",{"property":"og:title","content":"乐观锁和悲观锁 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"乐观锁和悲观锁 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@4f","v":null,"s":"$d"}},"u":"$@50","b":"Xz7dCtox-_1_wWwaEf6-F"}
-54:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L4b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L4d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$4e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"乐观锁和悲观锁 | Journal"}],["$","meta","1",{"property":"og:title","content":"乐观锁和悲观锁 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"乐观锁和悲观锁 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/database/basics/%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@4f","v":null,"s":"$d"}},"u":"$@50","b":"0tOV10k36JsCatdbLwDvX"}
+54:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1f:["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"CREATE"}]
 20:["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":" TABLE"}]
 21:["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" products"}]
@@ -74,8 +74,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$",
 43:["$","p",null,{"children":"悲观锁适用于写多读少、数据竞争激烈的场景，或者对数据一致性要求极高的业务场景，例如："}]
 44:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"库存扣减"}],"：确保商品库存不会超卖。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"银行转账"}],"：确保账户金额的正确性，避免数据不一致。"]}],"\n"]}]
 45:["$","p",null,{"children":"在这些场景下，宁愿牺牲一些并发性能，也要保证数据的绝对正确。但需要注意的是，过度使用悲观锁可能导致死锁和性能瓶颈，因此在使用时要仔细评估业务需求。"}]
-46:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-47:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+46:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+47:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 48:["$","$L54",null,{"children":["$","$4e",null,{"name":"Next.MetadataOutlet","children":"$@55"}]}]
 50:true
 d:300

@@ -1,31 +1,31 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/3upf9srjuhilk.js"
-5:"/_next/static/chunks/3y2tt348pojq3.js"
-6:"/_next/static/chunks/41-z5x5trgx8c.js"
-7:"/_next/static/chunks/0qcnmjfudcjdt.js"
-8:"/_next/static/chunks/0lyhagl8xiw9j.js"
+4:"/_next/static/chunks/1_bpnj5jk8_4a.js"
+5:"/_next/static/chunks/1xrwb70izv3wq.js"
+6:"/_next/static/chunks/047w6wde8387l.js"
+7:"/_next/static/chunks/2vwoaas_i6pn1.js"
+8:"/_next/static/chunks/2g5i-drb76a9n.js"
 9:I[18496,["$4","$5","$6","$7","$8"],"default"]
-a:I[37392,["$4","$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3ii_9sxab98wo.js"
-10:"/_next/static/chunks/2aeis9jc6zexi.js"
-11:"/_next/static/chunks/1ie06apk7n8bo.js"
-12:"/_next/static/chunks/2ef1dx62kaeic.js"
-13:"/_next/static/chunks/2iuc2-wdxnmt9.js"
-14:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
-16:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
+a:I[637392,["$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/3qeg1zbbjczd8.js"
+10:"/_next/static/chunks/1xwtkn3h2-f6o.js"
+11:"/_next/static/chunks/0ro371mn5_asi.js"
+12:"/_next/static/chunks/0a6i36-m5b4vw.js"
+13:"/_next/static/chunks/04u5gwgs_erna.js"
+14:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsTitle"]
+16:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsDescription"]
 17:"MarkdownCopyButton"
-18:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
+18:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$17"]
 19:"ViewOptionsPopover"
-1a:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
-1b:I[20071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
-1c:I[57332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
-1d:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
-1e:I[14333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
+1a:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"$19"]
+1b:I[820071,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"DocsBody"]
+1c:I[157332,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Heading"]
+1d:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"CodeBlock"]
+1e:I[514333,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"Pre"]
 61:"ViewportBoundary"
-62:I[92646,["$4","$5","$6","$7","$8"],"$61"]
+62:I[792646,["$4","$5","$6","$7","$8"],"$61"]
 63:"MetadataBoundary"
-64:I[92646,["$4","$5","$6","$7","$8"],"$63"]
+64:I[792646,["$4","$5","$6","$7","$8"],"$63"]
 65:"$Sreact.suspense"
 c:X
 c:C
@@ -33,9 +33,9 @@ d:X
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#localdate","title":"LocalDate"},{"depth":2,"url":"#localtime","title":"LocalTime"},{"depth":2,"url":"#localdatetime","title":"LocalDateTime"},{"depth":2,"url":"#instant","title":"Instant"},{"depth":2,"url":"#zoneid-与-zoneoffset","title":"ZoneId 与 ZoneOffset"},{"depth":2,"url":"#offsetdatetime--offsettime","title":"OffsetDateTime / OffsetTime"},{"depth":2,"url":"#zoneddatetime","title":"ZonedDateTime"},{"depth":2,"url":"#类型间转换","title":"类型间转换"},{"depth":2,"url":"#与旧-api-互转","title":"与旧 API 互转"},{"depth":2,"url":"#设计原则","title":"设计原则"}],"children":[["$","$L15",null,{"children":"java.time 正确使用姿势"}],["$","$L16",null,{"className":"mb-0"}],["$","div",null,{"className":"flex flex-row gap-2 items-center border-b pb-6","children":[["$","$L18",null,{"markdownUrl":"/llms.mdx/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF.md"}],["$","$L1a",null,{"markdownUrl":"/llms.mdx/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF.md","githubUrl":"https://github.com/magicianlib/website/blob/main/content/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF.mdx"}]]}],["$","$L1b",null,{"children":[["$","p",null,{"children":[["$","code",null,{"children":"java.time"}],"（JDK 8 引入）是替代 ",["$","code",null,{"children":"java.util.Date"}]," / ",["$","code",null,{"children":"Calendar"}]," 的日期时间 API，所有类型不可变、线程安全。类型按是否含时区分为三类："]}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":["本地类型（不含时区）：",["$","code",null,{"children":"LocalDate"}],"、",["$","code",null,{"children":"LocalTime"}],"、",["$","code",null,{"children":"LocalDateTime"}]]}],"\n",["$","li",null,{"children":["偏移 / 时区类型：",["$","code",null,{"children":"OffsetDateTime"}],"、",["$","code",null,{"children":"OffsetTime"}],"、",["$","code",null,{"children":"ZonedDateTime"}]]}],"\n",["$","li",null,{"children":["时间轴瞬时：",["$","code",null,{"children":"Instant"}]]}],"\n"]}],"\n",["$","p",null,{"children":["选用原则：表示\"日历上的日期 / 钟表上的时间\"用 ",["$","code",null,{"children":"Local*"}],"；存储、传输、计算时间点用 ",["$","code",null,{"children":"Instant"}],"；需要按地区呈现或换算用 ",["$","code",null,{"children":"ZonedDateTime"}],"。"]}],"\n",["$","$L1c",null,{"as":"h2","id":"localdate","children":"LocalDate"}],"\n",["$","p",null,{"children":["只含年月日的日期，无时区。默认字符串 ",["$","code",null,{"children":"2025-06-15"}],"。"]}],"\n",["$","p",null,{"children":"创建："}],"\n",["$","$L1d",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$L1e",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"LocalDate."}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"now"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"();                 "}],["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"// 当前日期（按系统时区）"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"LocalDate."}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"of"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"("}],"$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}],"\n","$L26"]}]}]}],"\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c"]}]]}],["$L5d","$L5e"],"$L5f"]}],"p":"$@60","v":null,"s":"$d"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"java/core/Java8%2520%25E6%2597%25A5%25E6%259C%259F/java.time%2520%25E6%25AD%25A3%25E7%25A1%25AE%25E4%25BD%25BF%25E7%2594%25A8%25E5%25A7%25BF%25E5%258A%25BF","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L62",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L64",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$65",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"java.time 正确使用姿势 | Journal"}],["$","meta","1",{"property":"og:title","content":"java.time 正确使用姿势 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"java.time 正确使用姿势 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@66","v":null,"s":"$d"}},"u":"$@67","b":"Xz7dCtox-_1_wWwaEf6-F"}
-9f:I[94677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
-a0:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L62",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L64",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$65",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"java.time 正确使用姿势 | Journal"}],["$","meta","1",{"property":"og:title","content":"java.time 正确使用姿势 | Journal"}],["$","meta","2",{"property":"og:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}],["$","meta","3",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","4",{"name":"twitter:title","content":"java.time 正确使用姿势 | Journal"}],["$","meta","5",{"name":"twitter:image","content":"http://localhost:3000/og/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/java.time%20%E6%AD%A3%E7%A1%AE%E4%BD%BF%E7%94%A8%E5%A7%BF%E5%8A%BF/image.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@66","v":null,"s":"$d"}},"u":"$@67","b":"0tOV10k36JsCatdbLwDvX"}
+9f:I[894677,["$4","$5","$6","$7","$8","$f","$10","$11","$12","$13"],"default"]
+a0:I[792646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 1f:["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"2025"}]
 20:["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":", "}]
 21:["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"6"}]
@@ -98,8 +98,8 @@ a0:I[92646,["$4","$5","$6","$7","$8"],"OutletBoundary"]
 5a:["$","p",null,{"children":["格式化与解析（",["$","code",null,{"children":"DateTimeFormatter"}],"、pattern 占位符、时区与 UTC 处理）见 ",["$","$L9f",null,{"href":"/docs/java/core/Java8%20%E6%97%A5%E6%9C%9F/%E6%97%A5%E6%9C%9F%E6%A0%BC%E5%BC%8F%E5%8C%96%20DateTimeFormatter","children":"日期格式化 DateTimeFormatter"}],"。"]}]
 5b:["$","$L1c",null,{"as":"h2","id":"设计原则","children":"设计原则"}]
 5c:["$","ul",null,{"children":["\n",["$","li",null,{"children":"类型不可变、线程安全，无需同步，可作常量共享。"}],"\n",["$","li",null,{"children":["用工厂方法创建（",["$","code",null,{"children":"now"}]," / ",["$","code",null,{"children":"of"}]," / ",["$","code",null,{"children":"parse"}],"），不直接 ",["$","code",null,{"children":"new"}],"。"]}],"\n",["$","li",null,{"children":["存储、传输、跨系统交互用 ",["$","code",null,{"children":"Instant"}]," 或 epoch 毫秒（UTC，无歧义），展示时再按用户时区转 ",["$","code",null,{"children":"ZonedDateTime"}]," / ",["$","code",null,{"children":"LocalDateTime"}],"。"]}],"\n",["$","li",null,{"children":["涉及时区一律用 IANA 时区 ID（",["$","code",null,{"children":"Asia/Shanghai"}],"），避免缩写。"]}],"\n"]}]
-5d:["$","script","script-0",{"src":"/_next/static/chunks/2ef1dx62kaeic.js","async":true}]
-5e:["$","script","script-1",{"src":"/_next/static/chunks/2iuc2-wdxnmt9.js","async":true}]
+5d:["$","script","script-0",{"src":"/_next/static/chunks/0a6i36-m5b4vw.js","async":true}]
+5e:["$","script","script-1",{"src":"/_next/static/chunks/04u5gwgs_erna.js","async":true}]
 5f:["$","$La0",null,{"children":["$","$65",null,{"name":"Next.MetadataOutlet","children":"$@a1"}]}]
 67:true
 d:300
