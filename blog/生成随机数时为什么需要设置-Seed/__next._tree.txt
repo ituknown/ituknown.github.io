@@ -1,9 +1,9 @@
 :HL["/_next/static/chunks/04ukb53i92v09.css","style"]
-:HL["/_next/static/chunks/0zr4fimsed6pz.css","style"]
+:HL["/_next/static/chunks/2ux_nbdl_z2_r.css","style"]
 :HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["https://media.ituknown.org/blog-media/PRNG/PRNG_f(x)_sketch.jpeg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"%25E7%2594%259F%25E6%2588%2590%25E9%259A%258F%25E6%259C%25BA%25E6%2595%25B0%25E6%2597%25B6%25E4%25B8%25BA%25E4%25BB%2580%25E4%25B9%2588%25E9%259C%2580%25E8%25A6%2581%25E8%25AE%25BE%25E7%25BD%25AE-Seed","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(home)","h":96,"c":"$Q2"}]]
-0:{"b":"H-vFgYG74ALNb9WHpYgHN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"UiKpbc7F8HKRODopo3VIc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
